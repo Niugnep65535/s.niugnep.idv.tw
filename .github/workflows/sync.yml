@@ -4,6 +4,7 @@ on:
   schedule:
     # 每半小時自動執行一次（UTC 時間）
    - cron: '30 * * * *'
+   - cron: '0 * * * *'
   # 允許在 GitHub Actions 頁面手動點擊按鈕立即測試
   workflow_dispatch:
 
