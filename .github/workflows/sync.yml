@@ -2,8 +2,8 @@ name: Update Social Feeds
 
 on:
   schedule:
-    # 每 6 小時自動執行一次（UTC 時間）
-    - cron: '0 */6 * * *'
+    # 每 1 小時自動執行一次（UTC 時間）
+    - cron: '0 */1 * * *'
   # 允許在 GitHub Actions 頁面手動點擊按鈕立即測試
   workflow_dispatch:
 
@@ -19,7 +19,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Run fetch script
-        run: python3 scripts/fetch_feeds.py
+        run: |
+          cd scripts
+          python3 sync.py
 
       - name: Commit and push if changed
         run: |
