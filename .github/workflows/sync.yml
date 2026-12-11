@@ -2,6 +2,83 @@ name: Update Social Feeds
 
 on:
   schedule:
+    # 每小時的第 11 分與第 45 分自動執行（UTC 時間）
+    - cron: '11,54 * * * *'
+  # 允許在 GitHub Actions 頁面手動點擊按鈕立即測試
+  workflow_dispatch:
+    inputs:
+      environment:
+        required: true
+        description: '67'
+        default: true
+        type: boolean
+
+# 同時開啟寫入 Repo 與部署 GitHub Pages 的權限
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run fetch script
+        run: |
+          python3 sync.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "搬貨苦力 [github-actions]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update social feeds"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+  build:
+    runs-on: ubuntu-latest
+    # 必須等抓資料並 push 完成後，才重新拉取最新程式碼進行編譯
+    needs: fetch-and-commit
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "latest"
+          extended: true
+
+      - name: Build
+        run: hugo --minify
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4name: Update Social Feeds
+
+on:
+  schedule:
     # 每半小時自動執行一次（UTC 時間）
     - cron: '11 * * * *'
     - cron: '45 * * * *'
