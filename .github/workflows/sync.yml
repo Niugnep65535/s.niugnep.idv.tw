@@ -20,7 +20,6 @@ jobs:
 
       - name: Run fetch script
         run: |
-          cd scripts
           python3 sync.py
 
       - name: Commit and push if changed
