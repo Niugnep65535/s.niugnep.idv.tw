@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{ .Content }}
-    {{ range site.RegularPages }}
+    {{ range where site.RegularPages "RelPermalink" "ne" "/about/" }}
         <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
         <i>
             <time datetime='{{ .Date.Format "2006-01-02" }}'>
