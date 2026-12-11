@@ -3,7 +3,7 @@ name: Update Social Feeds
 on:
   schedule:
     # 每小時的第 11 分與第 45 分自動執行（UTC 時間）
-    - cron: '11,54 * * * *'
+    - cron: '11,56 * * * *'
   # 允許在 GitHub Actions 頁面手動點擊按鈕立即測試
   workflow_dispatch:
     inputs:
