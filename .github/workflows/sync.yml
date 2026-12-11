@@ -3,10 +3,16 @@ name: Update Social Feeds
 on:
   schedule:
     # 每半小時自動執行一次（UTC 時間）
-   - cron: '30 * * * *'
-   - cron: '0 * * * *'
+    - cron: '11 * * * *'
+    - cron: '45 * * * *'
   # 允許在 GitHub Actions 頁面手動點擊按鈕立即測試
   workflow_dispatch:
+    inputs:
+      environment:
+        required: true
+        description: '67'
+        default: true
+        type: boolean
 
 # 必須開啟寫入權限，否則 git push 會噴 403 錯誤
 permissions:
