@@ -1,0 +1,19 @@
+<div style="font-size:0.8em;display:flex;gap:16px;justify-content:center;">
+  <p>
+    {{ if .PrevInSection }}
+    <a href="{{ .PrevInSection.Permalink }}">
+      << 上一篇</a>
+        {{ else }}
+        <strike>
+          << 上一篇</strike>
+            {{ end }}
+  </p>
+  <p>|</p>
+  <p>
+    {{ if .NextInSection }}
+    <a href="{{ .NextInSection.Permalink }}">下一篇 >></a>
+    {{ else }}
+    <strike>下一篇 >></strike>
+    {{ end }}
+  </p>
+</div>

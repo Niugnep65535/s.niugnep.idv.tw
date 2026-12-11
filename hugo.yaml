@@ -1,0 +1,37 @@
+baseURL: 'https://s.niugnep.idv.tw/'
+locale: 'en-us'
+title: 'Niugnep 的收件匣'
+theme: "bear"
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+menu:
+  main:
+    - name: "所有貼文"
+      url: /
+      weight: 1
+    - name: "關於本站"
+      url: /about
+      weight: 2
+    - name: "Bluesky"
+      url: /bsky
+      weight: 3
+    - name: "YouTube"
+      url: /yt
+      weight: 4
+    - name: "主站"
+      url: https://niugnep.idv.tw
+      weight: 999
+
+params:
+  tm: |
+    Bluesky 與 YouTube 分別為 Bluesky Social PBC 與 Google LLC 之商標。  
+    本網站與上述公司無官方關聯。
+  copyright: © 2026 Niugnep Hsueh. All rights reserved.
+  madewith: | 
+    基於 [Hugo](https://gohugo.io/) 與 [Hugo Bear 主題](https://github.com/janraasch/hugo-bearblog/)
+    ʕ•ᴥ•ʔ
+    色彩配置為 [Bear Blog](https://bearblog.dev/) 的 Hilda

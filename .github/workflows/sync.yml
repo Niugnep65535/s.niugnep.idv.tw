@@ -1,0 +1,34 @@
+name: Update Social Feeds
+
+on:
+  schedule:
+    # 每 6 小時自動執行一次（UTC 時間）
+    - cron: '0 */6 * * *'
+  # 允許在 GitHub Actions 頁面手動點擊按鈕立即測試
+  workflow_dispatch:
+
+# 必須開啟寫入權限，否則 git push 會噴 403 錯誤
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run fetch script
+        run: python3 scripts/fetch_feeds.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "搬貨苦力 [github-actions]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/bsky.json data/youtube.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update social feeds"
+            git push
+          else
+            echo "No changes to commit."
+          fi

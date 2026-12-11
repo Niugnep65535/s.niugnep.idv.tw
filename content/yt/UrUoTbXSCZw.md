@@ -1,0 +1,17 @@
+---
+title: "[YouTube] 完 全 勝 利 | Install Arch Linux (not everyday until anything) for 8'10"
+date: 2026-11-29T05:34:01+00:00
+---
+[https://www.youtube.com/watch?v=UrUoTbXSCZw](https://www.youtube.com/watch?v=UrUoTbXSCZw)
+
+![https://i2.ytimg.com/vi/UrUoTbXSCZw/hqdefault.jpg](https://i2.ytimg.com/vi/UrUoTbXSCZw/hqdefault.jpg)
+
+```
+錄製：OBS  
+剪輯：Kdenlive  
+  
+音樂：  
+《G弦之歌》  
+《YAJU&U》  
+《冬之花》
+```
