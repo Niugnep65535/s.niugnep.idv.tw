@@ -6,7 +6,7 @@ date: 2026-11-17T17:57:27+00:00
 
 ![https://i1.ytimg.com/vi/xFwHIS8e_7c/hqdefault.jpg](https://i1.ytimg.com/vi/xFwHIS8e_7c/hqdefault.jpg)
 
-### 簡介
+```
 Oh, the f*cking 1st mock exam...  
   
 Record: Spectacle  
@@ -16,4 +16,4 @@ Track: Xaia, Rain Man, Oly - Breakdown [NCS Release]
 Music provided by NoCopyrightSounds.  
 Watch:    • Xaia, Rain Man, Oly - Breakdown | Dubstep ...    
 Free Download / Stream: http://ncs.io/Breakdown
-
+```

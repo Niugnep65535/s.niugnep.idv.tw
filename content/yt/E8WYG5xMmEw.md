@@ -6,7 +6,7 @@ date: 2026-10-15T05:03:52+00:00
 
 ![https://i2.ytimg.com/vi/E8WYG5xMmEw/hqdefault.jpg](https://i2.ytimg.com/vi/E8WYG5xMmEw/hqdefault.jpg)
 
-### 簡介
+```
 Record: Spectacle  
 Clip: *FFmpeg script*  
   
@@ -14,4 +14,4 @@ Track: SKYL1NK - The Wizard [NCS Release]
 Music provided by NoCopyrightSounds.  
 Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT  
 Free Download / Stream: https://ncs.io/thewizard
-
+```
