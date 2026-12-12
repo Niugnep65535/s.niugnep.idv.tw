@@ -133,6 +133,7 @@ ul.blog-posts li a:visited {
     color: var(--visited-color);
 }
 
+
 pre {
     overflow-x: scroll;
 }
