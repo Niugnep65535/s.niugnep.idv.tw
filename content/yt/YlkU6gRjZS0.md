@@ -6,7 +6,7 @@ date: 2026-11-21T11:26:03+00:00
 
 ![https://i2.ytimg.com/vi/YlkU6gRjZS0/hqdefault.jpg](https://i2.ytimg.com/vi/YlkU6gRjZS0/hqdefault.jpg)
 
-```
+### 簡介
 Day 50? That's pretty cool.  
   
 Record: Spectacle  
@@ -16,4 +16,4 @@ Track: Speo - Make A Stand (feat. Budobo)  [NCS Release]
 Music provided by NoCopyrightSounds.  
 Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT  
 Free Download / Stream: http://ncs.io/makeastand
-```
+

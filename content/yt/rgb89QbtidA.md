@@ -6,7 +6,7 @@ date: 2026-11-25T17:01:41+00:00
 
 ![https://i3.ytimg.com/vi/rgb89QbtidA/hqdefault.jpg](https://i3.ytimg.com/vi/rgb89QbtidA/hqdefault.jpg)
 
-```
+### 簡介
 Record: Spectacle  
 Clip: *FFmpeg script*  
   
@@ -14,4 +14,4 @@ Track: Sex Whales & Roee Yeger - Where Was I (feat. Ashley Apollodor) [NCS Relea
 Music provided by NoCopyrightSounds.  
 Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT  
 Free Download / Stream: https://ncs.io/wherewasi
-```
+

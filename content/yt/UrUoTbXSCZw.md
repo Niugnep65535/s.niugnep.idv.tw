@@ -6,7 +6,7 @@ date: 2026-11-29T05:34:01+00:00
 
 ![https://i2.ytimg.com/vi/UrUoTbXSCZw/hqdefault.jpg](https://i2.ytimg.com/vi/UrUoTbXSCZw/hqdefault.jpg)
 
-```
+### 簡介
 錄製：OBS  
 剪輯：Kdenlive  
   
@@ -14,4 +14,4 @@ date: 2026-11-29T05:34:01+00:00
 《G弦之歌》  
 《YAJU&U》  
 《冬之花》
-```
+

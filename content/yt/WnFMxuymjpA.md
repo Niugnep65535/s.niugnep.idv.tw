@@ -6,7 +6,7 @@ date: 2026-12-06T19:51:47+00:00
 
 ![https://i4.ytimg.com/vi/WnFMxuymjpA/hqdefault.jpg](https://i4.ytimg.com/vi/WnFMxuymjpA/hqdefault.jpg)
 
-```
+### 簡介
 試音，非完整翻唱。  
 本影片基於 CC BY-SA 4.0 授權。  
 ---  
@@ -14,4 +14,4 @@ date: 2026-12-06T19:51:47+00:00
 橋接工具：AndroidMic  
 螢幕錄製：OBS  
 剪輯：沒有
-```
+
