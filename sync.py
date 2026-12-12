@@ -2,7 +2,12 @@ import bsky
 import yt
 import json
 
-bsky_posts = bsky.process("https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=niugnep.idv.tw")
+try:
+    bsky_posts = bsky.process("https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=niugnep.idv.tw")
+except Exception as e:
+    print(f"An error raised while processing Bluesky posts. Ignoring. ({e})")
+    bsky_posts = []
+    
 
 for i in bsky_posts:
     if i["type"] == 'reply':
@@ -26,7 +31,11 @@ date: {i['time']}
         f.write(md)
     print(f'Generated Bluesky: {i["url"].split('/')[-1]}.')
 
-yt_videos = yt.process_youtube_feed("https://www.youtube.com/feeds/videos.xml?channel_id=UCZwP5mh_u9pR-ae4buCHE8A")
+try:
+    yt_videos = yt.process_youtube_feed("https://www.youtube.com/feeds/videos.xml?channel_id=UCZwP5mh_u9pR-ae4buCHE8A")
+except Exception as e:
+    print(f"An error raised while processing YouTube videos. Ignoring. ({e})")
+    yt_videos = []
 
 for i in yt_videos:
     md = f"""---
