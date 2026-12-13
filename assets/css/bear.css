@@ -1,16 +1,16 @@
 :root {
     --width: 720px;
-    --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
-    --font-secondary: Verdana, sans-serif;
-    --font-scale: 1.2em;
-    --background-color: #120c0e;
-    --heading-color: #d9d8dc;
-    --text-color: #d9d8dc;
-    --link-color: #eb99a1;
-    --visited-color:  #e26f7a;
-    --code-background-color: #231d1f;
-    --code-color: #d9d8dc;
-    --blockquote-color: #d9d8dc;
+    --font-main: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+    --font-secondary: ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono', monospace;
+    --font-scale: 1em;
+    --background-color: #222129;
+    --heading-color: #FFA86A;
+    --text-color: #FFA86A;
+    --link-color: #FFA86A;
+    --visited-color: #bc8d6b;
+    --code-background-color: #ebddd2;
+    --code-color: #222129;
+    --blockquote-color: #222;
 }
 
 body {
@@ -27,7 +27,12 @@ body {
     color: var(--text-color);
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: var(--font-main);
     color: var(--heading-color);
 }
@@ -35,18 +40,26 @@ h1, h2, h3, h4, h5, h6 {
 a {
     color: var(--link-color);
     cursor: pointer;
-    text-decoration: none;
+    text-decoration: underline;
 }
 
 a:hover {
-	color: var(--visited-color);
+    text-decoration: underline;
+}
+
+main {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    padding: 30px;
+    border: 1px solid var(--link-color);
 }
 
 nav a {
     margin-right: 8px;
 }
 
-strong, b {
+strong,
+b {
     color: var(--heading-color);
 }
 
@@ -65,7 +78,7 @@ table {
 
 hr {
     border: 0;
-    border-top: 1px solid var(--link-color);
+    border-top: 1px dashed;
 }
 
 img {
@@ -77,29 +90,36 @@ code {
     padding: 2px;
     background-color: var(--code-background-color);
     color: var(--code-color);
+    border-radius: 3px;
 }
 
 blockquote {
-    border-left: 5px solid var(--link-color);
-  	padding: 0 15px;
-  	margin: 15px 0;
-  	line-height: 50px;
-  	font-size: 16px;
-  	background-color: var(--code-background-color);
-    color: var(--code-color);
+    border-top: 1px solid var(--heading-color);
+    border-bottom: 1px solid var(--heading-color);
+    color: var(--text-color);
+    padding: 20px;
+    font-style: italic;
+    margin-left: 0px;
+    margin-right: 0px;
 }
 
 footer {
     padding: 25px 0;
     text-align: center;
+    opacity: 0.6;
+}
+
+.title:hover {
+    text-decoration: none;
 }
 
 .title h1 {
- 	color: var(--link-color); 
-}
-
-.title h1:hover {
-  	color: var(--visited-color);
+    font-size: 1em;
+    padding: 5px 10px;
+    background: var(--heading-color);
+    color: var(--background-color);
+    display: inline-block;
+    font-weight: 400;
 }
 
 .inline {
@@ -115,6 +135,11 @@ footer {
     overflow-x: auto;
 }
 
+
+.highlight {
+    border-left: 5px solid var(--heading-color);
+}
+
 /* blog post list */
 ul.blog-posts {
     list-style-type: none;
@@ -123,17 +148,46 @@ ul.blog-posts {
 
 ul.blog-posts li {
     display: flex;
+    margin-bottom: 20px;
+}
+
+
+
+ul.blog-posts li time {
+    font-style: normal;
 }
 
 ul.blog-posts li span {
- 	min-width: 150px; 
+    flex: 0 0 130px;
 }
 
 ul.blog-posts li a:visited {
     color: var(--visited-color);
 }
 
+table {
+    border-collapse: collapse;
+}
 
-pre {
-    overflow-x: scroll;
+table,
+th,
+td {
+    border: 1px dashed var(--heading-color);
+    padding: 10px;
+}
+
+@media only screen and (max-width:767px) {
+    main {
+        padding: 20px;
+        margin-top: 30px;
+        margin-bottom: 10px;
+    }
+
+    ul.blog-posts li {
+        flex-direction: column;
+    }
+
+    ul.blog-posts li span {
+        flex: unset;
+    }
 }

@@ -1,4 +1,5 @@
 import bsky
+import os
 import yt
 import json
 
@@ -25,7 +26,8 @@ date: {i['time']}
         md += f'引用的文章：[{i["quote_url"]}]({i["quote_url"]})  \n'
 
     md += f'原文連結：[{i["url"]}]({i["url"]})'
-    
+
+    os.makedirs('content/bsky', exist_ok=True)
     with open(f'content/bsky/{i["url"].split('/')[-1]}.md', 'w') as f:
         f.write(md)
     print(f'Generated Bluesky: {i["url"].split('/')[-1]}.')
@@ -49,6 +51,7 @@ date: {i['updated']}
 {i['description'].replace('\n', '  \n')}
 ```
 """
+    os.makedirs('content/yt', exist_ok=True)
     with open(f'content/yt/{i["url"].split('/')[-1].split('=')[-1]}.md', 'w') as f:
         f.write(md)
     print(f'Generated YouTube: {i["url"].split('/')[-1].split('=')[-1]}.')

@@ -2,7 +2,7 @@ name: Deploy Hugo site to Pages
 
 on:
   schedule:
-    - cron: '11,56 * * * *'
+    - cron: '13,37 * * * *'
   push:
     branches: ["main"]
   workflow_dispatch:

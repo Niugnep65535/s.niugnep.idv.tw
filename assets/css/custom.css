@@ -1,3 +1,6 @@
 img {
-    max-width: 50% !important;
+    max-width: 75% !important;
+}
+pre {
+    overflow-x: scroll;
 }
