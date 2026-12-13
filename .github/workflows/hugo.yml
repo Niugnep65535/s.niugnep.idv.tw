@@ -1,19 +1,11 @@
 name: Deploy Hugo site to Pages
 
 on:
+  schedule:
+    - cron: '11,56 * * * *'
   push:
     branches: ["main"]
-  schedule:
-    # 每小時的第 11 分與第 45 分自動執行（UTC 時間）
-    - cron: '11,56 * * * *'
-  # 允許在 GitHub Actions 頁面手動點擊按鈕立即測試
   workflow_dispatch:
-    inputs:
-      environment:
-        required: true
-        description: '67'
-        default: true
-        type: boolean
 
 # 同時開啟寫入 Repo 與部署 GitHub Pages 的權限
 permissions:
@@ -21,12 +13,21 @@ permissions:
   pages: write
   id-token: write
 
+# 避免同時多次部署造成衝突
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
 jobs:
   fetch-and-commit:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      # 若 sync.py 需要額外套件，請取消以下註解並修改套件名稱
+      # - name: Install dependencies
+      #   run: pip install requests
 
       - name: Run fetch script
         run: |

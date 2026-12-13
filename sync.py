@@ -8,12 +8,11 @@ except Exception as e:
     print(f"An error raised while processing Bluesky posts. Ignoring. ({e})")
     bsky_posts = []
     
-
 for i in bsky_posts:
     if i["type"] == 'reply':
         continue
     md = f"""---
-title: \"[Bluesky] {i['text'][0:10].replace('\n', ' ')}...\"
+title: \"[Bluesky] {i['text'][0:10].replace('\n', ' ')}{'...' if len(i['text']) > 10 else ''}\"
 date: {i['time']}
 ---
 {i['text'].replace('\n', '  \n')}
