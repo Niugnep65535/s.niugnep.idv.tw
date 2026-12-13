@@ -6,12 +6,12 @@ date: 2026-10-15T10:51:36+00:00
 
 ![https://i2.ytimg.com/vi/UINw9GeoZ2Q/hqdefault.jpg](https://i2.ytimg.com/vi/UINw9GeoZ2Q/hqdefault.jpg)
 
-```
-Record: Spectacle  
-Clip: *FFmpeg script*  
-  
-Track: Paul Flint - Watch The World Burn (feat. Chris Linton) [NCS Release]  
-Music provided by NoCopyrightSounds.  
-Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT  
+<p>
+Record: Spectacle<br>
+Clip: *FFmpeg script*<br>
+<br>
+Track: Paul Flint - Watch The World Burn (feat. Chris Linton) [NCS Release]<br>
+Music provided by NoCopyrightSounds.<br>
+Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT<br>
 Free Download / Stream: https://ncs.io/WTWB
-```
+</p>

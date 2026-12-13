@@ -6,12 +6,12 @@ date: 2026-10-15T05:03:52+00:00
 
 ![https://i2.ytimg.com/vi/E8WYG5xMmEw/hqdefault.jpg](https://i2.ytimg.com/vi/E8WYG5xMmEw/hqdefault.jpg)
 
-```
-Record: Spectacle  
-Clip: *FFmpeg script*  
-  
-Track: SKYL1NK - The Wizard [NCS Release]  
-Music provided by NoCopyrightSounds.  
-Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT  
+<p>
+Record: Spectacle<br>
+Clip: *FFmpeg script*<br>
+<br>
+Track: SKYL1NK - The Wizard [NCS Release]<br>
+Music provided by NoCopyrightSounds.<br>
+Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT<br>
 Free Download / Stream: https://ncs.io/thewizard
-```
+</p>

@@ -6,12 +6,12 @@ date: 2026-11-29T05:34:01+00:00
 
 ![https://i2.ytimg.com/vi/UrUoTbXSCZw/hqdefault.jpg](https://i2.ytimg.com/vi/UrUoTbXSCZw/hqdefault.jpg)
 
-```
-錄製：OBS  
-剪輯：Kdenlive  
-  
-音樂：  
-《G弦之歌》  
-《YAJU&U》  
+<p>
+錄製：OBS<br>
+剪輯：Kdenlive<br>
+<br>
+音樂：<br>
+《G弦之歌》<br>
+《YAJU&U》<br>
 《冬之花》
-```
+</p>

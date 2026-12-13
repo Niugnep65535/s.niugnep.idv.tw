@@ -6,12 +6,12 @@ date: 2026-12-06T19:51:47+00:00
 
 ![https://i4.ytimg.com/vi/WnFMxuymjpA/hqdefault.jpg](https://i4.ytimg.com/vi/WnFMxuymjpA/hqdefault.jpg)
 
-```
-試音，非完整翻唱。  
-本影片基於 CC BY-SA 4.0 授權。  
----  
-收音裝置：Google Pixel 7 Pro  
-橋接工具：AndroidMic  
-螢幕錄製：OBS  
+<p>
+試音，非完整翻唱。<br>
+本影片基於 CC BY-SA 4.0 授權。<br>
+---<br>
+收音裝置：Google Pixel 7 Pro<br>
+橋接工具：AndroidMic<br>
+螢幕錄製：OBS<br>
 剪輯：沒有
-```
+</p>

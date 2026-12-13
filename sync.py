@@ -47,9 +47,9 @@ date: {i['updated']}
 
 ![{i['thumbnail']}]({i['thumbnail']})
 
-```
-{i['description'].replace('\n', '  \n')}
-```
+<p>
+{i['description'].replace('\n', '<br>\n')}
+</p>
 """
     os.makedirs('content/yt', exist_ok=True)
     with open(f'content/yt/{i["url"].split('/')[-1].split('=')[-1]}.md', 'w') as f:

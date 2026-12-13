@@ -6,14 +6,14 @@ date: 2026-11-21T11:26:03+00:00
 
 ![https://i2.ytimg.com/vi/YlkU6gRjZS0/hqdefault.jpg](https://i2.ytimg.com/vi/YlkU6gRjZS0/hqdefault.jpg)
 
-```
-Day 50? That's pretty cool.  
-  
-Record: Spectacle  
-Clip: *FFmpeg script*  
-  
-Track: Speo - Make A Stand (feat. Budobo)  [NCS Release]  
-Music provided by NoCopyrightSounds.  
-Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT  
+<p>
+Day 50? That's pretty cool.<br>
+<br>
+Record: Spectacle<br>
+Clip: *FFmpeg script*<br>
+<br>
+Track: Speo - Make A Stand (feat. Budobo)  [NCS Release]<br>
+Music provided by NoCopyrightSounds.<br>
+Watch more NCS on YouTube: https://NCS.lnk.to/YouTubeAT<br>
 Free Download / Stream: http://ncs.io/makeastand
-```
+</p>
