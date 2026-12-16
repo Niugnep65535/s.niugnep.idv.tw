@@ -1,6 +1,6 @@
 ---
 title: "[YouTube] Install Arch Linux everyday until my graduation exam ends - Day 50"
-date: 2026-11-21T11:26:03+00:00
+date: 2026-12-15T23:57:49+00:00
 ---
 [https://www.youtube.com/watch?v=YlkU6gRjZS0](https://www.youtube.com/watch?v=YlkU6gRjZS0)
 
