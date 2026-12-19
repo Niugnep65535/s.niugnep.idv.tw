@@ -8,7 +8,7 @@ NS = {
     "media": "http://search.yahoo.com/mrss/",
 }
 
-def process_youtube_feed(url: str) -> list[dict]:
+def process(url: str) -> list[dict]:
     with urllib.request.urlopen(url, timeout=15) as res:
         xml_data = res.read()
 
@@ -48,4 +48,4 @@ def process_youtube_feed(url: str) -> list[dict]:
 
 if __name__ == "__main__":
     feed_url = "https://www.youtube.com/feeds/videos.xml?channel_id=UCZwP5mh_u9pR-ae4buCHE8A"
-    print(json.dumps(process_youtube_feed(feed_url), ensure_ascii=False, indent=2))
+    print(json.dumps(process(feed_url), ensure_ascii=False, indent=2))

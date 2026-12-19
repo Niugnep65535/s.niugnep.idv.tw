@@ -22,6 +22,9 @@ menu:
     - name: "YouTube"
       url: /yt
       weight: 4
+    - name: "Mastodon"
+      url: /mastodon
+      weight: 4
     - name: "主站"
       url: https://niugnep.idv.tw
       weight: 999
