@@ -1,6 +1,6 @@
 ---
 title: "[YouTube] i use arch btw"
-date: 2026-11-30T19:16:33+00:00
+date: 2026-12-20T15:23:59+00:00
 ---
 [https://www.youtube.com/watch?v=b_FVHuGdyrc](https://www.youtube.com/watch?v=b_FVHuGdyrc)
 

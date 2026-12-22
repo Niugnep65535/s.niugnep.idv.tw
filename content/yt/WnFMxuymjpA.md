@@ -1,6 +1,6 @@
 ---
 title: "[YouTube] 麥克風測試 | 暮色迴響（一部分）"
-date: 2026-12-06T19:51:47+00:00
+date: 2026-12-20T15:38:32+00:00
 ---
 [https://www.youtube.com/watch?v=WnFMxuymjpA](https://www.youtube.com/watch?v=WnFMxuymjpA)
 
