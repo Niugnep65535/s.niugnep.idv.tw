@@ -1,6 +1,6 @@
 ---
 title: "[YouTube] 用AI寫的「鋼琴鍵盤」彈《雨愛》"
-date: 2026-12-24T08:31:38+00:00
+date: 2026-12-25T08:30:13+00:00
 ---
 [https://www.youtube.com/watch?v=AgPvPJsCtrU](https://www.youtube.com/watch?v=AgPvPJsCtrU)
 
